@@ -12,7 +12,5 @@ Welcome to the Localization wiki!
             <br />
             <input type="button" id="bEmbedDashboardAction" value="Embed Dashboard" />
         </div>
-
-        <div id="dashboardContainer"></div>
     </asp:Panel>
 </div>

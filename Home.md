@@ -1,6 +1,5 @@
 Welcome to the Localization wiki!
 
-`
 // Read embed application token from textbox
 var txtAccessToken = $('#txtAccessToken').val();
  
@@ -53,5 +52,3 @@ dashboard.off("tileClicked");
 dashboard.on("tileClicked", function(event) {
     Log.log(event.detail);
  });
-
-`

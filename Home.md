@@ -1,7 +1,7 @@
 Welcome to the Localization wiki!
 
 
-`<!-- Embed Dashboard-->
+<!-- Embed Dashboard-->
 <div> 
     <asp:Panel ID="PanelEmbed" runat="server" Visible="true">
         <div>
@@ -15,4 +15,4 @@ Welcome to the Localization wiki!
 
         <div id="dashboardContainer"></div>
     </asp:Panel>
-</div>`
+</div>

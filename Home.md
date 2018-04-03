@@ -7,5 +7,6 @@ Welcome to the Localization wiki!
           <div><b class="step">Step 3</b>: Embed a dashboard</div>
           <div>Enter an embed url for a dashboard from Step 2 (starts with https://):</div>
           <input type="text" id="tb_EmbedURL" style="width: 1024px;" />
+          <input type="button" id="bEmbedDashboardAction" value="Embed Dashboard" />
     </asp:Panel>
 </div>

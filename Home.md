@@ -12,7 +12,7 @@
 
 ### SQL Operations Studio
  - [Team Page](./SQL-Operations-Studio)
- - [News](./SQL-Operations-Studio-Project-News)
+ - [News](https://gcrfelix.github.io/Localization/)
 
 ### SQL Tools On Linux
  - [Team Page](./SQL-Tools-on-Linux-Team-Page)
